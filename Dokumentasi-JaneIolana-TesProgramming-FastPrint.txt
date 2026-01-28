@@ -1,0 +1,26 @@
+Note:
+1. import_data.php adalah proses pengambilan data dari API
+2. db_name : tes_fastprint
+3. database yang digunakan : Laragon/HeidiSQL
+4. Framework yang digunakan : Yii 2.0
+
+Cara Menjalankan Program:
+1. Gunakan terminal Laragon / Command Prompt Windows
+2. Di tempat saya karena Laragon saya letakkan di partisi D maka saya ketik
+	"D:\laragon\www"
+	"cd tes_fastprint"
+	"composer create-project --prefer-dist yiisoft/yii2-app-basic basic"
+3. Setelah Yii 2.0 berhasil kemudian di terminal Laragon / Command Prompt Windows ketik
+	"D:"
+	"cd laragon/www/tes_fastprint/basic"
+	"php yii serve"
+4. Setelah "php yii serve" maka akan muncul http localhost, copy link, buka di browser chrome
+
+======================================================================================================
+Dokumentasi Program:
+
+1. KONFIGURASI DATABASE
+"D:/laragon/www/tes_fastprint/basic/config/db.php"
+
+2. CARA MENJALANKAN SCRIPT IMPORT DATA
+"D:\laragon\www\tes_fastprint\import_data.php" --> saya menjalankan di browser Chrome
